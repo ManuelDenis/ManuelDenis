@@ -4,22 +4,13 @@ I am a Software Development Engineer specializing in web development with a stro
 
 ## 🚀 About Me
 
-I am currently developing a highly secure authentication system for a banking application, leveraging modern web technologies such as Django, Django REST Framework, Next.js, and PostgreSQL.
+In prezent dezvolt o platformă SaaS de programări cu asistent vocal AI · Django, PostgreSQL, Redis, LangChain/LangGraph, OpenAI, Telnyx · [github.com/…/syncora]
 
-The system includes:
-JWT-based authentication via HttpOnly and Secure cookies
-CSRF protection across both browser and API layers
-Custom rate limiting and IP-based throttling to prevent brute-force attacks
-Google OAuth2 integration for seamless and secure third-party login
-2FA (Two-Factor Authentication) using Google Authenticator (TOTP) for critical actions and login
-Login lockout mechanism after multiple failed attempts (with exponential backoff)
-Granular access control using role-based permissions and API scopes
-Strict cookie policies (HttpOnly, Secure, SameSite)
-Comprehensive security headers, including Content-Security-Policy, Strict-Transport-Security, X-Frame-Options, Referrer-Policy, etc.
-XSS and clickjacking protection via frontend sanitization and backend validation
-Device/session management, with refresh token rotation and invalidation
-Audit logging and traceability for login attempts and permission changes
-The architecture is designed to meet financial-grade security standards, with a focus on resilience, data integrity, and attack surface minimization.
+Am construit o platformă multi-tenant prin care companiile (saloane, consultanți, săli de fitness) își gestionează serviciile, angajații, programul de lucru și programările.
+Am integrat un asistent telefonic AI care răspunde 24/7. Asistentul fixează, mută și anulează programări și răspunde la întrebări despre servicii, prețuri și specialiști. Folosește Telnyx Call Control, transcriere în timp real și un agent LangGraph cu unelte și memorie persistentă în PostgreSQL.
+Am implementat un motor de calcul al orelor libere: ține cont de ture multiple, concedii, clase de grup și prerezervări temporare. Același motor e folosit de asistentul AI și de panoul web.
+Am eliminat dublele programări la apeluri simultane prin prerezervări și blocări tranzacționale (select_for_update). Comportamentul e verificat prin teste care simulează confirmări simultane.
+Am construit un panou de administrare cu agendă zilnică și săptămânală pe angajați, roluri (administrator / operator) cu invitații pe email, filtre și căutare.
 
 ## 🌱 Currently Exploring
 
