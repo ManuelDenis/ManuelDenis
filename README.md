@@ -12,12 +12,19 @@ Am implementat un motor de calcul al orelor libere: ține cont de ture multiple,
 Am eliminat dublele programări la apeluri simultane prin prerezervări și blocări tranzacționale (select_for_update). Comportamentul e verificat prin teste care simulează confirmări simultane.
 Am construit un panou de administrare cu agendă zilnică și săptămânală pe angajați, roluri (administrator / operator) cu invitații pe email, filtre și căutare.
 
-## 🌱 Currently Exploring
+Backend: Python, Django, Django REST Framework, django-allauth (autentificare, invitații, resetare parolă), arhitectură multi-tenant, roluri și permisiuni
 
-- 🚀  Expanding My Full Stack Web Development Skills
-  - Next.js & React: Learning server-side rendering and static site generation for optimized, high-performance applications
-  - Redux: Deepening my understanding of state management to build dynamic, interactive front-end experiences.
-  - Tailwind CSS: Crafting modern, responsive, and visually appealing user interfaces with a utility-first approach.
+Baze de date: PostgreSQL (constrângeri condiționale, tranzacții, select_for_update, migrări), Redis (cache)
+
+AI și LLM: LangChain, LangGraph (agenți cu unelte, middleware, memorie persistentă prin checkpointer), OpenAI API, proiectarea prompturilor și a uneltelor pentru agenți vocali
+
+Telefonie și voce: Telnyx Call Control (webhook-uri, transcriere în timp real, text-to-speech), procesarea evenimentelor asincrone
+
+Frontend: React.js, React-Bootstrap, Bootstrap 5, șabloane Django, JavaScript
+
+Integrări: API-uri REST externe, email tranzacțional (SMTP / Resend)
+
+Practici: concurență și consistența datelor, testare pe scenarii (inclusiv apeluri simultane), depanare pe baza jurnalelor, măsurarea performanței
 
  ## 🏆 Achievements
 - 🌟 Completed Hacktoberfest 2023 - Contributed to open source projects and celebrated the spirit of collaboration.
